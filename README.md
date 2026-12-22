@@ -1,4 +1,4 @@
-# Olá, eu sou o João Pedro da Silva 👋
+# Olá, sou o João Pedro
 
 **Programador Júnior** no Hospital São Francisco de Americana, em São Paulo, Brasil.
 
